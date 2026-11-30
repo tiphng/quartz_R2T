@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: tiphng.github.io/quartz
+  baseUrl: tiphng.github.io/quartz_R2T
   ignorePatterns:
     - private
     - templates
