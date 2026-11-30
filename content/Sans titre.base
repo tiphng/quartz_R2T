@@ -1,0 +1,6 @@
+views:
+  - type: table
+    name: Tableau
+    order:
+      - file.name
+      - file.tags
